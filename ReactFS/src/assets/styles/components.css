@@ -1,0 +1,17 @@
+/* Add some images and icons to demonstrate assets folder */
+.logo {
+  width: 32px;
+  height: 32px;
+}
+
+/* Placeholder for image assets - you can add actual images here */
+.placeholder-image {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(45deg, #f0f0f0, #e0e0e0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  border-radius: 4px;
+}

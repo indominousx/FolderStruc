@@ -1,0 +1,18 @@
+/* Minimal global styles */
+:root {
+  --bg: #f8fafc;
+  --fg: #0f172a;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+code {
+  background: rgba(2,6,23,0.05);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
